@@ -38,7 +38,7 @@ list "$PV" CLAUDE.md RULES.md docs/REVIEW.md docs/BRANCHES.md docs/tasks/README.
 if [ -n "$JOURNAL" ]; then echo "журнал задачи в работе:$JOURNAL"
 else echo "Журнал задачи в работе (docs/tasks/NNN-*.md по ветке task/NNN-...) ещё не заведён."; fi
 echo "Справочные - когда задача до них дошла (раздел, который правишь, - целиком; журнал опытов - Grep перед опытом):"
-echo "  $PV: ARCHITECTURE.md, server/README.md, docs/EXPERIMENTS.md"
+echo "  $PV: ARCHITECTURE.md, docs/APP_ARCHITECTURE.md, server/README.md, docs/EXPERIMENTS.md"
 echo "  $GE: docs/ai/RULES.md разделы 2-6, docs/ai/EXPERIMENTS.md, docs/ai/ENGINE_NOTES.md, docs/ai/GAMEDATA.md"
 for r in "$GE" "$PV"; do
   [ -d "$r/.git" ] && echo "$r - ветка $(git -C "$r" branch --show-current); правила читать свежие (git pull)"
